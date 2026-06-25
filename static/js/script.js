@@ -1,26 +1,28 @@
 function myFunction() {
-  const menu = document.getElementById("menuOculto");
+  const menu = document.getElementById("menu");
+  const menu2 = document.getElementById("menu2");
   const botaoX = document.getElementById("button-ham-x");
 
-  if (menu.classList.contains("menuOculto")) {
-    menu.classList.remove("menuOculto");
-    menu.classList.add("menuOculto2");
+  if (menu.classList.contains("menu")) {
+    console.log(menu.classList);
+    menu.classList.remove("menu");
+    menu.classList.add("menu2");
 
     botaoX.style.display = "block";
   } else {
-    menu.classList.remove("menuOculto2");
-    menu.classList.add("menuOculto");
+    menu.classList.remove("menu2");
+    menu.classList.add("menu");
 
     botaoX.style.display = "none";
   }
 }
 
 function fecharMenu() {
-  const menu = document.getElementById("menuOculto");
+  const menu = document.getElementById("menu");
   const botaoX = document.getElementById(".button-ham-x");
 
-  menu.classList.remove("menuOculto2");
-  menu.classList.add("menuOculto");
+  menu.classList.remove("menu2");
+  menu.classList.add("menu");
 
   botaoX.style.display = "none";
 }
